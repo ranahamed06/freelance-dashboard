@@ -1,0 +1,13 @@
+header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: auto;
+  color: #ffffff;
+  background-color: #f15bb5; /* Neon purple */
+  text-align: left;
+  font-size: 23px;
+  z-index: 100;
+  padding-left: 1rem;
+}

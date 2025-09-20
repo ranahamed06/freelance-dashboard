@@ -1,0 +1,14 @@
+table {
+  margin: auto;
+  width: 100%;
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+td, th {
+  text-align: center;
+  padding: 1rem;
+  border-bottom: 1px solid #333;
+}
